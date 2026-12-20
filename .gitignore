@@ -1,0 +1,6 @@
+*.class
+dex/
+classes/
+compiled.zip
+base.apk
+unsigned.apk
